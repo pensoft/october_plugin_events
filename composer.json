@@ -1,0 +1,24 @@
+{
+    "name": "pensoft/events-plugin",
+    "type": "october-plugin",
+    "description": "Events plugin for the Green Talent platform.",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Pensoft",
+            "email": "ai@pensoft.net"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "composer/installers": "~1.0"
+    },
+    "extra": {
+        "installer-name": "events"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pensoft\\Events\\": ""
+        }
+    }
+}

@@ -1,0 +1,13 @@
+<?php
+$topics = $record->topics;
+if ($topics->isEmpty()) {
+    echo '<span class="text-muted">&mdash;</span>';
+} else {
+    $labels = [];
+    foreach ($topics as $t) {
+        $labels[] = '<span class="label label-default" style="margin: 2px 4px 2px 0; display:inline-block;">'
+            . e($t->title) . '</span>';
+    }
+    echo implode(' ', $labels);
+}
+?>

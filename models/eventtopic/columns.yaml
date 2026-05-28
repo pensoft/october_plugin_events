@@ -1,0 +1,17 @@
+columns:
+    id:
+        label: ID
+        invisible: true
+    title:
+        label: Title
+        searchable: true
+    events_count:
+        label: Events
+        relation: events
+        valueFrom: count
+        default: 0
+        sortable: false
+    created_at:
+        label: Created
+        type: datetime
+        invisible: true

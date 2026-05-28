@@ -1,0 +1,21 @@
+v1.0.0:
+    - Initial release of Pensoft.Events.
+    - create_event_topics_table.php
+    - create_events_table.php
+
+v1.0.1:
+    - Switch event-topic relation from one-to-many to many-to-many.
+    - create_event_topic_pivot_table.php
+    - drop_topic_id_from_events_table.php
+
+v1.0.2:
+    - Add unique slug column auto-generated from the event title.
+    - add_slug_to_events_table.php
+
+v1.0.3:
+    - Add country column to events for filtering.
+    - add_country_to_events_table.php
+
+v1.0.4:
+    - Replace free-text country with country_id FK to RainLab.Location countries.
+    - replace_country_with_country_id.php

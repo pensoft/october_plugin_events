@@ -1,0 +1,18 @@
+scopes:
+    topics:
+        label: Topic
+        modelClass: Pensoft\Events\Models\EventTopic
+        nameFrom: title
+        conditions: |
+            id in (
+                select event_id from pensoft_events_event_topic
+                where topic_id in (:filtered)
+            )
+    online:
+        label: Online only
+        type: checkbox
+        conditions: online = 1
+    start_date:
+        label: Start date
+        type: daterange
+        conditions: start_date >= ':after' AND start_date <= ':before'

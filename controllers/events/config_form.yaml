@@ -1,0 +1,14 @@
+name: Event
+form: $/pensoft/events/models/event/fields.yaml
+modelClass: Pensoft\Events\Models\Event
+defaultRedirect: pensoft/events/events
+
+create:
+    title: New event
+    redirect: pensoft/events/events/update/:id
+    redirectClose: pensoft/events/events
+
+update:
+    title: Edit event
+    redirect: pensoft/events/events
+    redirectClose: pensoft/events/events

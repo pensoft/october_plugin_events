@@ -1,0 +1,17 @@
+title: Events
+list: $/pensoft/events/models/event/columns.yaml
+modelClass: Pensoft\Events\Models\Event
+recordUrl: pensoft/events/events/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 30
+showSetup: true
+showSorting: true
+showCheckboxes: true
+defaultSort:
+    column: start_date
+    direction: desc
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: backend::lang.list.search_prompt
+filter: $/pensoft/events/models/event/scopes.yaml

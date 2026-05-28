@@ -1,0 +1,14 @@
+name: Topic
+form: $/pensoft/events/models/eventtopic/fields.yaml
+modelClass: Pensoft\Events\Models\EventTopic
+defaultRedirect: pensoft/events/topics
+
+create:
+    title: New topic
+    redirect: pensoft/events/topics/update/:id
+    redirectClose: pensoft/events/topics
+
+update:
+    title: Edit topic
+    redirect: pensoft/events/topics
+    redirectClose: pensoft/events/topics

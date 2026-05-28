@@ -1,0 +1,9 @@
+fields:
+    title:
+        label: Title
+        span: left
+    sort_order:
+        label: Sort order
+        type: number
+        span: right
+        default: 0

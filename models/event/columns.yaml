@@ -1,0 +1,53 @@
+columns:
+    id:
+        label: ID
+        invisible: true
+    sort_order:
+        label: Order
+        sortable: true
+        searchable: false
+        invisible: true
+    title:
+        label: Title
+        searchable: true
+        sortable: true
+    topics:
+        label: Topics
+        type: partial
+        path: $/pensoft/events/controllers/events/_column_topics.htm
+        sortable: false
+        searchable: false
+    start_date:
+        label: Starts
+        type: datetime
+        sortable: true
+    end_date:
+        label: Ends
+        type: datetime
+        sortable: true
+    location:
+        label: Location
+        searchable: true
+        sortable: true
+    online:
+        label: Online
+        type: switch
+        sortable: true
+    organiser:
+        label: Organiser
+        searchable: true
+        sortable: true
+        invisible: true
+    contact_person:
+        label: Contact
+        searchable: true
+        invisible: true
+    email:
+        label: Email
+        searchable: true
+        invisible: true
+    created_at:
+        label: Created
+        type: datetime
+        sortable: true
+        invisible: true

@@ -1,0 +1,3 @@
+title: Reorder events
+nameFrom: title
+modelClass: Pensoft\Events\Models\Event

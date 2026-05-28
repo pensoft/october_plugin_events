@@ -1,0 +1,129 @@
+tabs:
+    fields:
+        title:
+            tab: Details
+            label: Title
+            span: left
+            required: true
+
+        slug:
+            tab: Details
+            label: Slug
+            span: right
+            preset:
+                field: title
+                type: slug
+            commentAbove: Auto-generated from the title. Edit carefully — used in the public URL.
+
+        description:
+            tab: Details
+            label: Description
+            type: richeditor
+            size: large
+            span: full
+
+        image:
+            tab: Details
+            label: Main image
+            type: fileupload
+            mode: image
+            imageWidth: 320
+            imageHeight: 180
+            span: left
+
+        topics:
+            tab: Details
+            label: Topics
+            type: taglist
+            mode: relation
+            nameFrom: title
+            span: right
+            placeholder: -- select one or more --
+            commentAbove: One event can be linked to multiple topics. Manage the list under Events → Topics.
+
+        start_date:
+            tab: Details
+            label: Start date
+            type: datepicker
+            mode: datetime
+            span: left
+            required: true
+
+        end_date:
+            tab: Details
+            label: End date
+            type: datepicker
+            mode: datetime
+            span: right
+            required: true
+
+        location:
+            tab: Details
+            label: Location (venue / city)
+            span: left
+
+        country_id:
+            tab: Details
+            label: Country
+            type: dropdown
+            span: right
+            placeholder: -- select a country --
+            commentAbove: Only countries enabled in RainLab.Location are listed.
+
+        online:
+            tab: Details
+            label: Online event
+            type: switch
+            default: false
+            span: left
+
+        organiser:
+            tab: Details
+            label: Organiser
+            span: left
+
+        url:
+            tab: Details
+            label: URL
+            span: right
+            placeholder: https://...
+
+        email:
+            tab: Details
+            label: Contact email
+            span: left
+
+        contact_person:
+            tab: Details
+            label: Contact person
+            span: right
+
+        speakers:
+            tab: Speakers
+            label: Speakers
+            type: repeater
+            prompt: Add speaker
+            titleFrom: name
+            form:
+                fields:
+                    name:
+                        label: Name
+                        span: left
+                    position:
+                        label: Position / Affiliation
+                        span: right
+                    image:
+                        label: Photo
+                        type: mediafinder
+                        mode: image
+                        span: full
+                        commentAbove: Pick an image from the Media library.
+
+        gallery:
+            tab: Gallery
+            label: Gallery images
+            type: fileupload
+            mode: image
+            imageWidth: 240
+            imageHeight: 160
+            span: full
