@@ -10,5 +10,4 @@ create:
 
 update:
     title: Edit topic
-    redirect: pensoft/events/topics
     redirectClose: pensoft/events/topics

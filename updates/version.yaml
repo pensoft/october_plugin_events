@@ -19,3 +19,6 @@ v1.0.3:
 v1.0.4:
     - Replace free-text country with country_id FK to RainLab.Location countries.
     - replace_country_with_country_id.php
+
+v1.0.5:
+    - Events and Topics save.

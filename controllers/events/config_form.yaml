@@ -10,5 +10,4 @@ create:
 
 update:
     title: Edit event
-    redirect: pensoft/events/events
     redirectClose: pensoft/events/events
